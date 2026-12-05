@@ -3,7 +3,7 @@ name: ollama-tray-e2e
 
 services:
   ollama:
-    image: ollama/ollama:0.40.5@sha256:5d3a2f25f9825628daba94dc0b1d421c7d57d6c03ae5faa9ba050e058bab8241
+    image: ollama/ollama:0.40.19@sha256:7e8c7ba387b11b09dcce1eff1118b1ab433564ed263434a7730c209f2ee346f4
     volumes:
       # Keeps the pulled model between local runs.
       - models:/root/.ollama
